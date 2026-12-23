@@ -1,0 +1,29 @@
+# Re-Poopulate (getrepoopulate.com)
+
+> Practical, phase-by-phase food guidance for rebuilding a healthy gut biome after a colonoscopy, antibiotics, or food poisoning—100% client-side saved plans, printable discharge grocery summary, zero accounts.
+
+Re-Poopulate is an independent educational and dietary self-care guide focused exclusively on gentle food recovery (soothing broths, soluble pectins, mild ferments, and global staples). It is unaffiliated with the 2012–2013 clinical FMT study colloquially titled "RePOOPulate."
+
+---
+
+## Recovery Tracks & Phases
+
+- **Post-Colonoscopy (3-Day Mucosal & Flora Reset):** Day 1: Soothe & Hydrate → Day 2: Seed the Microbes → Day 3: Feed & Diversify.
+- **Post-Antibiotics (14-Day Microbe Recovery Protocol):** Starving opportunistic yeasts, gentle re-seeding, and restoring bacterial diversity.
+- **Post-Food Bug (7-Day Gastro Re-Entry Protocol):** Settling acute inflammation, restoring fluids/electrolytes, and rebuilding tolerance.
+
+## Key Capabilities
+
+- **Quick-Start Staples & Safety Drawers:** Highlights immediate Recommended staples with collapsible Caution and Avoid drawers, plus instant Search and Dietary filters (Vegetarian, Vegan, Gluten-Free).
+- **Local Saved Plan & Printable Discharge Summary:** Bookmark items locally in `localStorage` and print a clean, distraction-free grocery discharge sheet via `@media print`.
+- **Interactive Science Deck:** [presentation.html](https://getrepoopulate.com/presentation.html) — overview of the recovery framework.
+
+---
+
+## Companion Ecosystem
+
+- [fallow.garden](https://fallow.garden/): Main client-side anthology of restorative web tools (Zone II: Soil & Gut).
+- [The Multitudes Within](https://fallow.garden/episodes/multitudes/): Multi-depth gut biome primer and interactive simulator.
+- [The Inner Meadow](https://fallow.garden/episodes/inner-meadow/): Weekly 30+ plant-species diversity and fermented-food tracker.
+- [Metabolic & Gut Biome Counter](https://fallow.garden/episodes/fastcounter/): Circadian fasting and migrating motor complex window tracker.
+- [You Are More Than You](https://youaremorethanyou.com/): Companion audio episodes, margin notes, and short films.

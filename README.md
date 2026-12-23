@@ -13,7 +13,7 @@ The practical guide on what to eat after a colonoscopy, antibiotics, or food poi
 
 Re-Poopulate is a mobile-first Progressive Web App (PWA) designed to give clear, food-first guidance for restoring gut health following major digestive disruptions. Rather than relying on overwhelming medical jargon, Re-Poopulate provides actionable phase-by-phase food recommendations tailored to specific recovery tracks. 
 
-As a proud member of the **fallow.garden** anthology (Corridor II: Human Biology & Holobiont Ecology), Re-Poopulate connects seamlessly with companion biological utilities like *The Multitudes Within*, *The Inner Meadow*, and the *Metabolic & Gut Biome Counter*.
+As a proud member of the **fallow.garden** anthology (Zone II: Soil & Gut), Re-Poopulate connects seamlessly with companion biological utilities like [The Multitudes Within](https://fallow.garden/episodes/multitudes/), [The Inner Meadow](https://fallow.garden/episodes/inner-meadow/), and the [Metabolic & Gut Biome Counter](https://fallow.garden/episodes/fastcounter/).
 
 ---
 

@@ -2,9 +2,11 @@
 <html lang="en" class="h-full bg-[#FAF7F2]">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The practical guide on what to eat to rebuild a healthy gut biome after a colonoscopy, antibiotics, or food poisoning.">
     <meta name="directree-verify" content="directree-verify=d8c71663c7af0719b70765785bb7456e">
     <meta name="google-site-verification" content="GQEXnVD34qtcu27BNllYCz7ZvIW5tGdQHAVqg4gw3b0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <script data-goatcounter="https://getrepoopulate.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
     <!-- Open Graph / Facebook / iMessage Meta Tags -->
@@ -12,14 +14,12 @@
     <meta property="og:url" content="https://getrepoopulate.com/">
     <meta property="og:title" content="Re-Poopulate — Guided Help to Rebuild Your Gut Biome">
     <meta property="og:description" content="The practical guide on what to eat to rebuild a healthy gut biome after a colonoscopy, antibiotics, or food poisoning.">
-    <meta property="og:image" content="https://getrepoopulate.com/og-preview.png">
 
     <!-- Twitter / X Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:card" content="summary">
     <meta name="twitter:url" content="https://getrepoopulate.com/">
     <meta name="twitter:title" content="Re-Poopulate — Guided Help to Rebuild Your Gut Biome">
     <meta name="twitter:description" content="The practical guide on what to eat to rebuild a healthy gut biome after a colonoscopy, antibiotics, or food poisoning.">
-    <meta name="twitter:image" content="https://getrepoopulate.com/og-preview.png">  
     
     <title>Re-Poopulate — Guided help to rebuild your gut biome</title>
 <link rel="canonical" href="https://getrepoopulate.com/" />
@@ -79,6 +79,34 @@
         }
     </script>
     <style>
+        :root {
+            --control-border: #87827b;
+        }
+
+        .control-border {
+            border-color: var(--control-border) !important;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible,
+        summary:focus-visible {
+            outline: 2px solid #26422F !important;
+            outline-offset: 2px !important;
+        }
+
+        details.protocol-drawer summary {
+            list-style: none;
+            cursor: pointer;
+        }
+        details.protocol-drawer summary::-webkit-details-marker {
+            display: none;
+        }
+        details.protocol-drawer[open] .drawer-chevron {
+            transform: rotate(180deg);
+        }
+
         .custom-scrollbar::-webkit-scrollbar {
             height: 4px;
         }
@@ -97,167 +125,163 @@
                 background: white !important;
                 color: black !important;
             }
-            header, section, footer, main, #saved-plan-modal, #feedback-modal, #tip-modal, #pwa-modal {
+            body > *:not(#print-summary-view) {
                 display: none !important;
             }
             #print-summary-view {
                 display: block !important;
+                padding: 0 !important;
+                max-width: 100% !important;
+            }
+            #print-summary-view .print-section,
+            #print-summary-view li,
+            #print-summary-view tr {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            #print-summary-view h2,
+            #print-summary-view h3,
+            #print-summary-view h4 {
+                break-after: avoid;
+                page-break-after: avoid;
             }
         }
     </style>
 </head>
 <body class="font-sans text-stone-800 h-full flex flex-col antialiased bg-[#FAF7F2] selection:bg-sage-100">
 
-    <!-- Anthology Corridor II Quick Navigation Bar -->
-    <div class="bg-stone-900 text-stone-300 text-xs py-2 px-4 border-b border-stone-800">
-        <div class="max-w-3xl mx-auto flex items-center justify-between flex-wrap gap-2">
-            <a href="https://fallow.garden" class="font-bold text-white hover:text-emerald-400 transition-colors flex items-center gap-1.5">
-                <span>🌿</span> <span>fallow.garden Anthology</span>
-            </a>
-            <div class="flex items-center gap-3 text-[11px] text-stone-400 flex-wrap">
-                <span class="text-stone-500 hidden sm:inline">Corridor II Utilities:</span>
-                <a href="https://fallow.garden/episodes/multitudes/index.html" class="hover:text-white transition-colors">The Multitudes Within</a>
-                <span>•</span>
-                <a href="https://fallow.garden/episodes/inner-meadow/index.html" class="hover:text-white transition-colors">The Inner Meadow</a>
-                <span>•</span>
-                <a href="https://fallow.garden/episodes/fastcounter/index.html" class="hover:text-white transition-colors">Gut Counter</a>
-            </div>
-        </div>
-    </div>
-
-    <!-- October 2026 Update Banner -->
-    <div class="bg-sage-50 border-b border-sage-200 text-sage-800 text-[11px] py-1.5 px-4 text-center font-semibold">
-        ✨ Database expanded (October 2026) with global recovery staples from Chinese, Indian, Korean, and Japanese cuisines.
-    </div>
-
     <header class="bg-white border-b border-oat-dark shadow-sm sticky top-0 z-40">
-        <div class="max-w-3xl mx-auto px-4 py-3 sm:px-6 flex items-center justify-between">
-            <div class="flex items-center space-x-2.5">
-                <div class="w-10 h-10 rounded-2xl bg-sage-500 text-white flex items-center justify-center font-extrabold text-xl shadow-md shadow-sage-500/20">
+        <div class="max-w-3xl mx-auto px-4 py-2.5 sm:px-6 flex items-center justify-between gap-2">
+            <div class="flex items-center space-x-2.5 min-w-0">
+                <div class="w-9 h-9 rounded-2xl bg-sage-600 text-white flex items-center justify-center font-extrabold text-lg shadow-md shadow-sage-600/20 shrink-0" aria-hidden="true">
                     🦠
                 </div>
-                <div>
-                    <h1 class="text-xl font-extrabold text-stone-900 tracking-tight leading-none">
-                        Re-Poopulate
-                    </h1>
-                    <p class="text-xs font-semibold text-sage-500 mt-0.5">
+                <div class="min-w-0">
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <h1 class="text-lg sm:text-xl font-extrabold text-stone-900 tracking-tight leading-none">
+                            Re-Poopulate
+                        </h1>
+                        <a href="https://fallow.garden/" class="hidden sm:inline-flex items-center text-[11px] font-semibold text-stone-600 hover:text-sage-800 underline decoration-dotted underline-offset-2 py-0.5">
+                            Part of fallow.garden ↗
+                        </a>
+                    </div>
+                    <p class="text-xs font-semibold text-sage-600 mt-0.5 truncate">
                         Guided help to rebuild your gut biome.
                     </p>
                 </div>
             </div>
-            <div class="flex items-center space-x-1.5 sm:space-x-2">
+            <div class="flex items-center space-x-1.5 sm:space-x-2 shrink-0">
                 <!-- Printable Summary Button -->
-                <button onclick="triggerPrintSummary()" title="Print Grocery Discharge Summary" class="text-xs font-bold text-stone-700 bg-white hover:bg-stone-50 border border-stone-200 px-2.5 py-1.5 rounded-full transition-colors flex items-center gap-1 shadow-sm">
-                    <span>🖨️</span>
+                <button type="button" onclick="triggerPrintSummary()" aria-label="Print Grocery Discharge Summary" title="Print Grocery Discharge Summary" class="min-h-[38px] min-w-[38px] justify-center text-xs font-bold text-stone-800 bg-white hover:bg-stone-50 border control-border px-2.5 py-1.5 rounded-full transition-colors flex items-center gap-1 shadow-sm">
+                    <span aria-hidden="true">🖨️</span>
                     <span class="hidden sm:inline">Print Guide</span>
                 </button>
                 <!-- Saved Plan Badge/Button -->
-                <button onclick="toggleSavedPlanModal()" class="text-xs font-bold text-sage-800 bg-sage-50 hover:bg-sage-100 border border-sage-200 px-2.5 py-1.5 rounded-full transition-colors flex items-center gap-1">
-                    <span>📌</span>
-                    <span id="saved-count-badge" class="bg-sage-500 text-white px-1.5 py-0.2 rounded-full text-[10px]">0</span>
+                <button type="button" onclick="toggleSavedPlanModal(this)" aria-label="Open My Saved Recovery Plan" title="Open My Saved Recovery Plan" class="min-h-[38px] min-w-[38px] justify-center text-xs font-bold text-sage-800 bg-sage-50 hover:bg-sage-100 border control-border px-2.5 py-1.5 rounded-full transition-colors flex items-center gap-1">
+                    <span aria-hidden="true">📌</span>
+                    <span id="saved-count-badge" class="bg-sage-600 text-white px-1.5 py-0.5 rounded-full text-[10px]">0</span>
                 </button>
-                <button onclick="toggleTipModal()" class="text-xs font-bold text-amber-800 bg-amber-50 hover:bg-amber-100 border border-amber-200 px-2.5 py-1.5 rounded-full transition-colors flex items-center gap-1">
-                    <span>☕</span>
+                <button type="button" onclick="toggleTipModal(this)" aria-label="Support Re-Poopulate" title="Support Re-Poopulate" class="min-h-[38px] min-w-[38px] justify-center text-xs font-bold text-amber-900 bg-amber-50 hover:bg-amber-100 border control-border px-2.5 py-1.5 rounded-full transition-colors flex items-center gap-1">
+                    <span aria-hidden="true">☕</span>
                     <span class="hidden sm:inline">Tip</span>
                 </button>
-                <button onclick="togglePwaModal()" class="text-xs font-semibold text-stone-700 bg-oat hover:bg-oat-dark/60 border border-oat-dark px-2.5 py-1.5 rounded-full transition-colors flex items-center gap-1">
-                    <span>📲</span>
+                <button type="button" onclick="togglePwaModal(this)" aria-label="Install Re-Poopulate App" title="Install Re-Poopulate App" class="min-h-[38px] min-w-[38px] justify-center text-xs font-semibold text-stone-800 bg-oat hover:bg-oat-dark/60 border control-border px-2.5 py-1.5 rounded-full transition-colors flex items-center gap-1">
+                    <span aria-hidden="true">📲</span>
                     <span class="hidden sm:inline">App</span>
                 </button>
             </div>
         </div>
     </header>
 
-    <!-- Section 1: Presentation & Hook Banner -->
-    <section class="bg-gradient-to-b from-sage-500 to-sage-600 text-white py-6 px-4 shadow-inner">
-        <div class="max-w-2xl mx-auto text-center space-y-3">
-            <h2 class="text-lg sm:text-xl font-extrabold tracking-tight flex items-center justify-center gap-2">
-                <span>🌱</span>
-                <span>Why your gut biome needs your help!</span>
+    <!-- Section 1: Compact Hero & Companion Links -->
+    <section class="bg-gradient-to-b from-sage-600 to-sage-800 text-white py-3.5 px-4 shadow-inner">
+        <div class="max-w-2xl mx-auto text-center space-y-2">
+            <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center justify-center gap-1.5">
+                <span aria-hidden="true">🌱</span>
+                <span>Why your gut biome needs your help</span>
             </h2>
-            <p class="text-xs sm:text-sm text-sage-100 font-medium leading-relaxed max-w-xl mx-auto">
-                “The practical guide on what to eat to rebuild a healthy gut biome after a <strong class="text-white underline decoration-sage-300">colonoscopy</strong>, <strong class="text-white underline decoration-sage-300">antibiotics</strong>, or <strong class="text-white underline decoration-sage-300">food poisoning</strong>.”
+            <p class="text-xs sm:text-sm text-white font-medium leading-snug max-w-xl mx-auto">
+                Practical food guidance after a <strong class="underline decoration-sage-100/70">colonoscopy</strong>, <strong class="underline decoration-sage-100/70">antibiotics</strong>, or <strong class="underline decoration-sage-100/70">food poisoning</strong>.
             </p>
-            <div class="pt-1 flex flex-col sm:flex-row items-center justify-center gap-2.5">
-                <a href="https://fallow.garden/episodes/multitudes/index.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white text-sage-800 hover:bg-sage-50 font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-2xl transition-all shadow-md hover:shadow-lg hover:-translate-y-0.5">
-                    <span>📊</span>
-                    <span>Explore the Interactive Science Deck</span>
-                    <span class="text-xs text-sage-500">→</span>
+            <div class="pt-0.5 flex flex-wrap items-center justify-center gap-2">
+                <a href="https://fallow.garden/episodes/multitudes/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 min-h-[38px] bg-white text-sage-800 hover:bg-sage-50 font-extrabold text-xs px-4 py-2 rounded-xl transition-all shadow-sm">
+                    <span aria-hidden="true">📊</span>
+                    <span>Interactive Science Deck</span>
+                    <span aria-hidden="true">→</span>
                 </a>
-                <a href="https://youaremorethanyou.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-sage-800/80 hover:bg-sage-900 text-white font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-2xl transition-all border border-sage-400/40 shadow-md hover:shadow-lg hover:-translate-y-0.5">
-                    <span>🎙️</span>
-                    <span>Listen to the Companion Podcast</span>
-                    <span class="text-xs text-sage-300">↗</span>
+                <a href="https://youaremorethanyou.com/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 min-h-[38px] bg-sage-800 hover:bg-stone-900 text-white font-extrabold text-xs px-4 py-2 rounded-xl transition-all border border-white/40 shadow-sm">
+                    <span aria-hidden="true">🎙️</span>
+                    <span>Companion Podcast</span>
+                    <span aria-hidden="true">↗</span>
                 </a>
             </div>
-            <p class="text-[11px] text-sage-200 font-medium pt-0.5">
-                🎧 Hear a detail-orientated guy &amp; a practical woman explain the 3-day recovery protocol on <em>You Are More Than You</em>.
-            </p>
         </div>
     </section>
 
     <!-- Main App Container -->
-    <main class="flex-1 max-w-3xl w-full mx-auto px-4 py-6 sm:px-6 space-y-6">
+    <main class="flex-1 max-w-3xl w-full mx-auto px-4 py-4 sm:px-6 space-y-4">
 
-        <!-- Track Selector (Colonoscopy / Antibiotics / Food Poisoning) -->
-        <div class="space-y-3">
-            <label class="block text-xs font-bold uppercase tracking-wider text-stone-500">
-                1. Select Your Recovery Track
-            </label>
-            <div class="grid grid-cols-3 gap-2 p-1.5 bg-oat/70 rounded-2xl border border-oat-dark/60">
-                <button onclick="setTrack('colonoscopy')" id="btn-colonoscopy" class="track-btn py-2.5 px-2 rounded-xl text-xs sm:text-sm font-bold transition-all text-center flex flex-col sm:flex-row items-center justify-center gap-1.5 shadow-sm bg-white text-sage-800 border border-stone-200">
-                    <span>🏥</span>
-                    <span class="truncate">Colonoscopy</span>
-                </button>
-                <button onclick="setTrack('antibiotics')" id="btn-antibiotics" class="track-btn py-2.5 px-2 rounded-xl text-xs sm:text-sm font-medium text-stone-600 transition-all text-center flex flex-col sm:flex-row items-center justify-center gap-1.5 hover:text-stone-900">
-                    <span>💊</span>
-                    <span class="truncate">Antibiotics</span>
-                </button>
-                <button onclick="setTrack('poisoning')" id="btn-poisoning" class="track-btn py-2.5 px-2 rounded-xl text-xs sm:text-sm font-medium text-stone-600 transition-all text-center flex flex-col sm:flex-row items-center justify-center gap-1.5 hover:text-stone-900">
-                    <span>🤢</span>
-                    <span class="truncate">Food Bug</span>
-                </button>
-            </div>
-
-            <!-- Track Intro Summary Banner -->
-            <div id="track-summary-card" class="bg-sage-50/80 border border-sage-200/80 p-4 rounded-2xl flex items-start space-x-3 shadow-sm">
-                <div class="text-xl shrink-0">💡</div>
-                <p id="track-summary-text" class="text-xs sm:text-sm text-stone-700 font-medium leading-relaxed">
-                    Loading overview...
-                </p>
-            </div>
-        </div>
-
-        <!-- Phase Timeline Selector -->
-        <div class="space-y-2">
-            <div class="flex justify-between items-center">
-                <label class="block text-xs font-bold uppercase tracking-wider text-stone-500">
-                    2. Choose Recovery Phase
-                </label>
-                <span id="phase-timeframe" class="text-xs font-semibold text-sage-600 bg-sage-50 px-2.5 py-0.5 rounded-full border border-sage-100">
-                    Day 1 Focus
+        <!-- Primary Navigation: Track & Phase Selectors -->
+        <nav aria-label="Recovery track and phase navigation" class="space-y-3">
+            <div class="space-y-2">
+                <span class="block text-xs font-bold uppercase tracking-wider text-stone-600">
+                    1. Select Your Recovery Track
                 </span>
+                <div class="grid grid-cols-3 gap-2 p-1.5 bg-oat/70 rounded-2xl border border-oat-dark/60">
+                    <button type="button" onclick="setTrack('colonoscopy')" id="btn-colonoscopy" aria-pressed="true" class="track-btn min-h-[44px] py-2 px-2 rounded-xl text-xs sm:text-sm font-bold transition-all text-center flex flex-col sm:flex-row items-center justify-center gap-1 shadow-sm bg-white text-sage-800 border control-border">
+                        <span aria-hidden="true">🏥</span>
+                        <span class="truncate">Colonoscopy</span>
+                    </button>
+                    <button type="button" onclick="setTrack('antibiotics')" id="btn-antibiotics" aria-pressed="false" class="track-btn min-h-[44px] py-2 px-2 rounded-xl text-xs sm:text-sm font-medium text-stone-700 transition-all text-center flex flex-col sm:flex-row items-center justify-center gap-1 hover:text-stone-900">
+                        <span aria-hidden="true">💊</span>
+                        <span class="truncate">Antibiotics</span>
+                    </button>
+                    <button type="button" onclick="setTrack('poisoning')" id="btn-poisoning" aria-pressed="false" class="track-btn min-h-[44px] py-2 px-2 rounded-xl text-xs sm:text-sm font-medium text-stone-700 transition-all text-center flex flex-col sm:flex-row items-center justify-center gap-1 hover:text-stone-900">
+                        <span aria-hidden="true">🤢</span>
+                        <span class="truncate">Food Bug</span>
+                    </button>
+                </div>
+
+                <!-- Track Intro Summary Banner -->
+                <div id="track-summary-card" class="bg-sage-50/80 border border-sage-200/80 p-3 rounded-2xl flex items-start space-x-2.5 shadow-sm">
+                    <div class="text-lg shrink-0" aria-hidden="true">💡</div>
+                    <p id="track-summary-text" class="text-xs sm:text-sm text-stone-700 font-medium leading-relaxed">
+                        Loading overview...
+                    </p>
+                </div>
             </div>
-            <div id="phase-buttons" class="flex space-x-2 overflow-x-auto pb-1 custom-scrollbar">
-                <!-- Dynamically populated phase buttons -->
+
+            <!-- Phase Timeline Selector -->
+            <div class="space-y-2">
+                <div class="flex justify-between items-center">
+                    <span class="block text-xs font-bold uppercase tracking-wider text-stone-600">
+                        2. Choose Recovery Phase
+                    </span>
+                    <span id="phase-timeframe" class="text-xs font-semibold text-sage-800 bg-sage-50 px-2.5 py-0.5 rounded-full border border-sage-200">
+                        Day 1 Focus
+                    </span>
+                </div>
+                <div id="phase-buttons" class="flex flex-wrap gap-2">
+                    <!-- Dynamically populated phase buttons -->
+                </div>
             </div>
-        </div>
+        </nav>
 
         <!-- Current Phase Context Banner -->
-        <div id="phase-context-card" class="bg-white p-4 rounded-2xl border border-oat-dark/60 shadow-sm flex items-start space-x-3.5">
-            <div class="text-2xl p-2 bg-sage-50 rounded-xl text-sage-600 shrink-0">
+        <div id="phase-context-card" class="bg-white p-3.5 rounded-2xl border border-oat-dark/60 shadow-sm flex items-start space-x-3">
+            <div class="text-xl p-1.5 bg-sage-50 rounded-xl text-sage-600 shrink-0" aria-hidden="true">
                 🌱
             </div>
-            <div class="flex-1 space-y-1.5">
+            <div class="flex-1 space-y-1">
                 <h3 id="phase-title" class="font-bold text-stone-900 text-sm sm:text-base leading-tight">
                     Phase Title Loading...
                 </h3>
-                <p id="phase-description" class="text-xs sm:text-sm text-stone-600 leading-relaxed pb-1.5 border-b border-oat-dark/40">
+                <p id="phase-description" class="text-xs sm:text-sm text-stone-700 leading-relaxed pb-1 border-b border-oat-dark/40">
                     Phase description loading...
                 </p>
                 <div class="flex items-start gap-1.5 pt-0.5">
-                    <span class="text-xs shrink-0 mt-0.5">🧠</span>
-                    <p id="phase-gut-brain" class="text-xs text-sage-700 font-medium leading-relaxed">
+                    <span class="text-xs shrink-0 mt-0.5" aria-hidden="true">🧠</span>
+                    <p id="phase-gut-brain" class="text-xs text-sage-800 font-medium leading-relaxed">
                         Gut-Brain Status loading...
                     </p>
                 </div>
@@ -265,30 +289,31 @@
         </div>
 
         <!-- Search & Filter Controls -->
-        <div class="space-y-3">
+        <div class="space-y-2.5">
             <div class="relative">
-                <input type="text" id="food-search" oninput="renderFoods()" placeholder="Search food or behavior (e.g. Millet, Breathing, Rice)..." 
-                    class="w-full pl-10 pr-4 py-3 bg-white border border-stone-200 rounded-2xl text-sm placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-sage-500 focus:border-transparent shadow-sm">
-                <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-stone-400">
+                <input type="text" id="food-search" oninput="renderFoods()" aria-label="Search foods or recovery protocols" placeholder="Search food or behavior (e.g. Millet, Breathing, Rice)..." 
+                    class="w-full pl-10 pr-4 py-2.5 min-h-[44px] bg-white border control-border rounded-2xl text-sm text-stone-900 placeholder-stone-500 shadow-sm">
+                <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-stone-600" aria-hidden="true">
                     🔍
                 </div>
             </div>
 
             <!-- Dietary Preference Filter Bar -->
-            <div class="flex items-center space-x-1.5 bg-oat/50 p-1.5 rounded-2xl border border-oat-dark/40 text-xs overflow-x-auto custom-scrollbar">
-                <span class="font-bold text-stone-500 pl-2 hidden sm:inline">Diet:</span>
-                <button onclick="setDiet('all')" id="diet-all" class="diet-btn flex-1 py-1.5 px-2 rounded-xl font-bold transition-all text-center bg-stone-900 text-white shadow-sm whitespace-nowrap">All</button>
-                <button onclick="setDiet('veg')" id="diet-veg" class="diet-btn flex-1 py-1.5 px-2 rounded-xl font-medium text-stone-600 hover:text-stone-900 transition-all text-center whitespace-nowrap">🌱 Veg</button>
-                <button onclick="setDiet('vegan')" id="diet-vegan" class="diet-btn flex-1 py-1.5 px-2 rounded-xl font-medium text-stone-600 hover:text-stone-900 transition-all text-center whitespace-nowrap">🌿 Vegan</button>
-                <button onclick="setDiet('gf')" id="diet-gf" class="diet-btn flex-1 py-1.5 px-2 rounded-xl font-medium text-stone-600 hover:text-stone-900 transition-all text-center whitespace-nowrap">🌾 Gluten-Free</button>
+            <div class="flex flex-wrap items-center gap-1.5 bg-oat/50 p-1.5 rounded-2xl border border-oat-dark/40 text-xs" role="group" aria-label="Dietary preference filter">
+                <span class="font-bold text-stone-600 pl-2 hidden sm:inline">Diet:</span>
+                <button type="button" onclick="setDiet('all')" id="diet-all" aria-pressed="true" class="diet-btn flex-1 min-h-[38px] py-1.5 px-2.5 rounded-xl font-bold transition-all text-center bg-stone-900 text-white shadow-sm whitespace-nowrap">All</button>
+                <button type="button" onclick="setDiet('veg')" id="diet-veg" aria-pressed="false" class="diet-btn flex-1 min-h-[38px] py-1.5 px-2.5 rounded-xl font-medium text-stone-700 hover:text-stone-900 transition-all text-center whitespace-nowrap">🌱 Veg</button>
+                <button type="button" onclick="setDiet('vegan')" id="diet-vegan" aria-pressed="false" class="diet-btn flex-1 min-h-[38px] py-1.5 px-2.5 rounded-xl font-medium text-stone-700 hover:text-stone-900 transition-all text-center whitespace-nowrap">🌿 Vegan</button>
+                <button type="button" onclick="setDiet('gf')" id="diet-gf" aria-pressed="false" class="diet-btn flex-1 min-h-[38px] py-1.5 px-2.5 rounded-xl font-medium text-stone-700 hover:text-stone-900 transition-all text-center whitespace-nowrap">🌾 Gluten-Free</button>
             </div>
 
             <!-- Filter Chips -->
-            <div id="filter-chips" class="flex space-x-2 overflow-x-auto pb-1 custom-scrollbar text-xs">
-                <button onclick="setFilter('all')" class="filter-chip px-3 py-1.5 rounded-full font-semibold transition-colors bg-stone-900 text-white">All Protocols</button>
-                <button onclick="setFilter('Recommended')" class="filter-chip px-3 py-1.5 rounded-full font-medium text-stone-600 bg-white border border-stone-200 hover:bg-stone-50">Safe / Recommended</button>
-                <button onclick="setFilter('Caution')" class="filter-chip px-3 py-1.5 rounded-full font-medium text-stone-600 bg-white border border-stone-200 hover:bg-stone-50">Caution</button>
-                <button onclick="setFilter('Avoid')" class="filter-chip px-3 py-1.5 rounded-full font-medium text-stone-600 bg-white border border-stone-200 hover:bg-stone-50">Avoid</button>
+            <div id="filter-chips" class="flex flex-wrap items-center gap-2 text-xs" role="group" aria-label="Protocol safety filter">
+                <button type="button" data-filter="all" onclick="setFilter('all', this)" aria-pressed="true" class="filter-chip min-h-[38px] px-3.5 py-1.5 rounded-full font-semibold transition-colors bg-stone-900 text-white border border-stone-900">All Protocols</button>
+                <button type="button" data-filter="Recommended" onclick="setFilter('Recommended', this)" aria-pressed="false" class="filter-chip min-h-[38px] px-3.5 py-1.5 rounded-full font-medium text-stone-700 bg-white border control-border hover:bg-stone-50">Safe / Recommended</button>
+                <button type="button" data-filter="Caution" onclick="setFilter('Caution', this)" aria-pressed="false" class="filter-chip min-h-[38px] px-3.5 py-1.5 rounded-full font-medium text-stone-700 bg-white border control-border hover:bg-stone-50">Caution</button>
+                <button type="button" data-filter="Avoid" onclick="setFilter('Avoid', this)" aria-pressed="false" class="filter-chip min-h-[38px] px-3.5 py-1.5 rounded-full font-medium text-stone-700 bg-white border control-border hover:bg-stone-50">Avoid</button>
+                <button type="button" id="active-reset-btn" onclick="resetFilters()" class="hidden min-h-[38px] px-3 py-1.5 rounded-full font-bold text-sage-800 bg-sage-50 hover:bg-sage-100 border control-border transition-colors">↺ Reset filters</button>
             </div>
         </div>
 
@@ -300,17 +325,17 @@
     </main>
 
     <!-- 2. "My Saved Recovery Plan" Modal (Bookmarking Feature) -->
-    <div id="saved-plan-modal" class="hidden fixed inset-0 bg-stone-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div id="saved-plan-modal" role="dialog" aria-modal="true" aria-labelledby="saved-plan-title" class="hidden fixed inset-0 bg-stone-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-lg w-full p-6 space-y-4 shadow-xl border border-stone-100 max-h-[85vh] flex flex-col">
             <div class="flex items-center justify-between pb-2 border-b border-stone-100">
                 <div class="flex items-center space-x-2">
-                    <span class="text-2xl">📌</span>
-                    <h3 class="font-extrabold text-stone-900 text-lg">My Saved Recovery Plan</h3>
+                    <span class="text-2xl" aria-hidden="true">📌</span>
+                    <div id="saved-plan-title" class="font-extrabold text-stone-900 text-lg">My Saved Recovery Plan</div>
                 </div>
-                <button onclick="toggleSavedPlanModal()" class="text-stone-400 hover:text-stone-600 font-bold text-lg p-1">✕</button>
+                <button type="button" onclick="closeAllModals()" aria-label="Close Saved Recovery Plan" class="min-h-[36px] min-w-[36px] text-stone-600 hover:text-stone-900 font-bold text-lg p-1 rounded-lg">✕</button>
             </div>
             
-            <p class="text-xs text-stone-600">
+            <p class="text-xs text-stone-700">
                 Protocols you bookmark during your recovery are saved locally on your device for quick reference.
             </p>
 
@@ -319,10 +344,10 @@
             </div>
 
             <div class="flex gap-2">
-                <button onclick="triggerPrintSummary()" class="flex-1 py-2.5 bg-sage-500 hover:bg-sage-600 text-white font-bold rounded-2xl text-xs transition-colors shadow-md">
+                <button type="button" onclick="triggerPrintSummary()" class="flex-1 min-h-[40px] py-2.5 bg-sage-600 hover:bg-sage-800 text-white font-bold rounded-2xl text-xs transition-colors shadow-md">
                     🖨️ Print Grocery List
                 </button>
-                <button onclick="toggleSavedPlanModal()" class="px-5 py-2.5 bg-stone-100 hover:bg-stone-200 text-stone-700 font-bold rounded-2xl text-xs transition-colors">
+                <button type="button" onclick="closeAllModals()" class="min-h-[40px] px-5 py-2.5 bg-stone-100 hover:bg-stone-200 text-stone-800 font-bold rounded-2xl text-xs transition-colors">
                     Close
                 </button>
             </div>
@@ -330,83 +355,83 @@
     </div>
 
     <!-- 3. Contact & Feedback Modal -->
-    <div id="feedback-modal" class="hidden fixed inset-0 bg-stone-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div id="feedback-modal" role="dialog" aria-modal="true" aria-labelledby="feedback-modal-title" class="hidden fixed inset-0 bg-stone-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-md w-full p-6 space-y-4 shadow-xl border border-stone-100">
             <div class="flex items-center justify-between">
                 <div class="flex items-center space-x-2">
-                    <span class="text-2xl">💬</span>
-                    <h3 class="font-extrabold text-stone-900 text-lg">Contact & Suggest</h3>
+                    <span class="text-2xl" aria-hidden="true">💬</span>
+                    <div id="feedback-modal-title" class="font-extrabold text-stone-900 text-lg">Contact &amp; Suggest</div>
                 </div>
-                <a href="mailto:david.mikosz@gmail.com?subject=getrepoopulate.com%20Feedback" class="hover:text-sage-600 underline decoration-dotted">Feedback</a>
+                <button type="button" onclick="closeAllModals()" aria-label="Close Contact and Suggest" class="min-h-[36px] min-w-[36px] text-stone-600 hover:text-stone-900 font-bold text-lg p-1 rounded-lg">✕</button>
             </div>
 
-            <p class="text-xs text-stone-600 leading-relaxed">
-                Have suggestions, missing foods, or recovery tips? Send us a direct note to help expand Re-Poopulate!
+            <p class="text-xs text-stone-700 leading-relaxed">
+                Have suggestions, missing foods, or recovery tips? Send a direct note to help expand Re-Poopulate!
             </p>
 
             <form onsubmit="sendFeedback(event)" class="space-y-3">
                 <div>
-                    <label class="block text-[11px] font-bold uppercase text-stone-500 mb-1">Your Note / Food Suggestion</label>
-                    <textarea id="feedback-message" required rows="4" placeholder="Share your suggestions, missing foods, or recovery feedback..." class="w-full p-3 border border-stone-200 rounded-xl text-xs focus:ring-2 focus:ring-sage-500 outline-none"></textarea>
+                    <label for="feedback-message" class="block text-[11px] font-bold uppercase text-stone-600 mb-1">Your Note / Food Suggestion</label>
+                    <textarea id="feedback-message" required rows="4" placeholder="Share your suggestions, missing foods, or recovery feedback..." class="w-full p-3 border control-border rounded-xl text-xs text-stone-900 placeholder-stone-500"></textarea>
                 </div>
                 <div class="flex justify-end gap-2">
-                    <button type="button" onclick="toggleFeedbackModal()" class="px-4 py-2 text-xs font-bold text-stone-500 hover:text-stone-800">Cancel</button>
-                    <button type="submit" class="px-4 py-2 bg-sage-500 hover:bg-sage-600 text-white font-bold rounded-xl text-xs transition-colors shadow-md shadow-sage-500/20">Send Note</button>
+                    <button type="button" onclick="closeAllModals()" class="min-h-[38px] px-4 py-2 text-xs font-bold text-stone-600 hover:text-stone-900">Cancel</button>
+                    <button type="submit" class="min-h-[38px] px-4 py-2 bg-sage-600 hover:bg-sage-800 text-white font-bold rounded-xl text-xs transition-colors shadow-md">Send Note</button>
                 </div>
             </form>
         </div>
     </div>
 
     <!-- 4. Support / Tip Jar Modal -->
-    <div id="tip-modal" class="hidden fixed inset-0 bg-stone-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div id="tip-modal" role="dialog" aria-modal="true" aria-labelledby="tip-modal-title" class="hidden fixed inset-0 bg-stone-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-md w-full p-6 space-y-4 shadow-xl border border-stone-100 text-center">
-            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center text-2xl mx-auto font-bold">
+            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center text-2xl mx-auto font-bold" aria-hidden="true">
                 ☕
             </div>
             <div>
-                <h3 class="font-extrabold text-stone-900 text-lg">Support Re-Poopulate</h3>
-                <p class="text-xs text-stone-600 mt-1 leading-relaxed">
+                <div id="tip-modal-title" class="font-extrabold text-stone-900 text-lg">Support Re-Poopulate</div>
+                <p class="text-xs text-stone-700 mt-1 leading-relaxed">
                     Re-Poopulate is a free community health utility. If this guide helped your recovery, tips are warmly appreciated!
                 </p>
             </div>
 
-            <a href="https://buymeacoffee.com/davidmikosz" target="_blank" rel="noopener noreferrer" class="block w-full py-3 bg-[#FFDD00] hover:bg-[#FFD000] text-stone-900 font-extrabold rounded-2xl text-xs transition-colors shadow-md flex items-center justify-center gap-2">
-                <span>☕</span> Buy Me a Coffee
+            <a href="https://buymeacoffee.com/davidmikosz" target="_blank" rel="noopener noreferrer" class="min-h-[42px] w-full py-3 bg-[#FFDD00] hover:bg-[#FFD000] text-stone-900 font-extrabold rounded-2xl text-xs transition-colors shadow-md flex items-center justify-center gap-2">
+                <span aria-hidden="true">☕</span> Buy Me a Coffee
             </a>
 
-            <button onclick="toggleTipModal()" class="text-xs font-bold text-stone-400 hover:text-stone-600">
+            <button type="button" onclick="closeAllModals()" class="min-h-[36px] px-4 py-1.5 text-xs font-bold text-stone-600 hover:text-stone-900">
                 Close
             </button>
         </div>
     </div>
 
     <!-- 5. PWA Installation Instructions Modal -->
-    <div id="pwa-modal" class="hidden fixed inset-0 bg-stone-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div id="pwa-modal" role="dialog" aria-modal="true" aria-labelledby="pwa-modal-title" class="hidden fixed inset-0 bg-stone-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-md w-full p-6 space-y-4 shadow-xl border border-stone-100">
             <div class="flex items-center justify-between">
                 <div class="flex items-center space-x-2">
-                    <span class="text-2xl">📲</span>
-                    <h3 class="font-extrabold text-stone-900 text-lg">Add to Home Screen</h3>
+                    <span class="text-2xl" aria-hidden="true">📲</span>
+                    <div id="pwa-modal-title" class="font-extrabold text-stone-900 text-lg">Add to Home Screen</div>
                 </div>
-                <button onclick="togglePwaModal()" class="text-stone-400 hover:text-stone-600 font-bold text-lg p-1">✕</button>
+                <button type="button" onclick="closeAllModals()" aria-label="Close Add to Home Screen" class="min-h-[36px] min-w-[36px] text-stone-600 hover:text-stone-900 font-bold text-lg p-1 rounded-lg">✕</button>
             </div>
             
-            <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+            <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
                 Install <strong>Re-Poopulate</strong> on your smartphone to access it like a downloaded app, complete with offline support!
             </p>
 
             <div class="space-y-3 text-xs bg-oat/50 p-3.5 rounded-2xl border border-oat-dark/50">
                 <div>
                     <strong class="text-stone-900 block font-bold mb-0.5">🍏 On iPhone (Safari):</strong>
-                    <p class="text-stone-600">Tap the <span class="font-bold text-sage-600">Share button</span> (bottom center) &rarr; scroll and tap <span class="font-bold text-stone-800">"Add to Home Screen"</span>.</p>
+                    <p class="text-stone-700">Tap the <span class="font-bold text-sage-800">Share button</span> (bottom center) &rarr; scroll and tap <span class="font-bold text-stone-900">"Add to Home Screen"</span>.</p>
                 </div>
                 <div class="pt-2 border-t border-oat-dark/40">
                     <strong class="text-stone-900 block font-bold mb-0.5">🤖 On Android (Chrome):</strong>
-                    <p class="text-stone-600">Tap the <span class="font-bold text-sage-600">Three Dots menu</span> (top right) &rarr; tap <span class="font-bold text-stone-800">"Install App"</span> or <span class="font-bold text-stone-800">"Add to Home Screen"</span>.</p>
+                    <p class="text-stone-700">Tap the <span class="font-bold text-sage-800">Three Dots menu</span> (top right) &rarr; tap <span class="font-bold text-stone-900">"Install App"</span> or <span class="font-bold text-stone-900">"Add to Home Screen"</span>.</p>
                 </div>
             </div>
 
-            <button onclick="togglePwaModal()" class="w-full py-3 bg-sage-500 hover:bg-sage-600 text-white font-bold rounded-2xl text-sm transition-colors shadow-md shadow-sage-500/20">
+            <button type="button" onclick="closeAllModals()" class="w-full min-h-[42px] py-3 bg-sage-600 hover:bg-sage-800 text-white font-bold rounded-2xl text-sm transition-colors shadow-md">
                 Got it!
             </button>
         </div>
@@ -416,10 +441,10 @@
     <div id="print-summary-view" class="hidden p-8 max-w-2xl mx-auto space-y-6">
         <div class="border-b pb-4 flex justify-between items-end">
             <div>
-                <h1 class="text-2xl font-bold text-black">Re-Poopulate — Discharge Grocery Summary</h1>
-                <p id="print-track-title" class="text-sm text-gray-600 mt-1 font-semibold">Post-Colonoscopy Recovery Protocol</p>
+                <div class="text-2xl font-bold text-black">Re-Poopulate — Discharge Grocery Summary</div>
+                <p id="print-track-title" class="text-sm text-gray-700 mt-1 font-semibold">Post-Colonoscopy Recovery Protocol</p>
             </div>
-            <div class="text-right text-xs text-gray-400">
+            <div class="text-right text-xs text-gray-600">
                 <p>getrepoopulate.com</p>
                 <p>Personalized Patient Guide (Updated Oct 2026)</p>
             </div>
@@ -429,51 +454,54 @@
             <!-- Dynamic Print Content Injected via JavaScript -->
         </div>
 
-        <div class="border-t pt-4 text-[10px] text-gray-500 leading-relaxed">
+        <div class="border-t pt-4 text-[10px] text-gray-600 leading-relaxed">
             <p><strong>Discharge Note:</strong> This guide provides general grocery recommendations for gentle gastrointestinal recovery. Always adhere to your gastroenterologist or physician's specific post-procedure instructions.</p>
         </div>
     </div>
 
-    <!-- Footer Discharge Disclaimer & Global Visitor Counter -->
+    <!-- Footer Discharge Disclaimer & Ecosystem Links -->
     <footer id="disclaimer" class="mt-auto bg-oat/50 border-t border-oat-dark py-6 px-4">
         <div class="max-w-3xl mx-auto space-y-4 text-center">
             
-            <!-- Corridor II Anthology Callout -->
-            <div class="bg-white/60 border border-stone-200/80 rounded-2xl p-3 max-w-md mx-auto text-xs text-stone-600 space-y-1">
-                <p class="font-semibold text-stone-900">🌿 Part of the fallow.garden Anthology</p>
-                <p class="text-[11px] text-stone-500">Explore companion biological utilities: <a href="https://fallow.garden/episodes/multitudes/index.html" class="underline hover:text-stone-900">The Multitudes Within</a> • <a href="https://fallow.garden/episodes/inner-meadow/index.html" class="underline hover:text-stone-900">The Inner Meadow</a></p>
+            <!-- Zone II Anthology Callout -->
+            <div class="bg-white/70 border border-stone-200/80 rounded-2xl p-3.5 max-w-lg mx-auto text-xs text-stone-700 space-y-1.5">
+                <p class="font-semibold text-stone-900">
+                    🌿 <a href="https://fallow.garden/" class="underline underline-offset-2 hover:text-sage-800 py-1 inline-block">Part of fallow.garden ↗</a> — Zone II Companion Tools
+                </p>
+                <p class="text-xs text-stone-600 flex items-center justify-center flex-wrap gap-x-2 gap-y-1">
+                    <a href="https://fallow.garden/episodes/multitudes/" class="underline hover:text-stone-900 py-1.5 px-1 inline-flex items-center min-h-[36px]">The Multitudes Within</a>
+                    <span aria-hidden="true">•</span>
+                    <a href="https://fallow.garden/episodes/inner-meadow/" class="underline hover:text-stone-900 py-1.5 px-1 inline-flex items-center min-h-[36px]">The Inner Meadow</a>
+                    <span aria-hidden="true">•</span>
+                    <a href="https://fallow.garden/episodes/fastcounter/" class="underline hover:text-stone-900 py-1.5 px-1 inline-flex items-center min-h-[36px]">Gut Counter</a>
+                </p>
             </div>
 
             <!-- Research Distinction & Disclaimer Note -->
-            <div class="bg-white/50 border border-stone-200/80 rounded-2xl p-3.5 max-w-xl mx-auto text-[11px] text-stone-500 leading-relaxed text-left space-y-1">
-                <p class="font-bold text-stone-700">⚖️ Research Distinction &amp; Disclaimer:</p>
+            <div class="bg-white/60 border border-stone-200/80 rounded-2xl p-3.5 max-w-xl mx-auto text-xs text-stone-700 leading-relaxed text-left space-y-1">
+                <p class="font-bold text-stone-800">⚖️ Research Distinction &amp; Disclaimer:</p>
                 <p>
                     <strong>getrepoopulate.com</strong> is an independent educational and dietary self-care guide focusing exclusively on gentle food recovery (soothing broths, soluble pectins, and mild ferments). It is completely unaffiliated with, distinct from, and not related to the 2012–2013 synthetic stool substitute / fecal microbiota transplant (FMT) clinical research study colloquially titled <em>"RePOOPulate"</em> (Petrof et al.). This site does not provide medical advice or clinical protocols; always consult your physician or gastroenterologist regarding post-procedure recovery.
                 </p>
             </div>
 
-            <p class="text-xs text-stone-500 leading-relaxed max-w-xl mx-auto">
+            <p class="text-xs text-stone-600 leading-relaxed max-w-xl mx-auto">
                 <strong>Discharge Notice:</strong> Re-Poopulate provides practical food suggestions for gentle digestion and microbiome support. Always follow your physician or gastroenterologist's specific discharge instructions.
             </p>
             
-            <!-- Global Visitor Counter & Interactive Links -->
-            <div class="flex items-center justify-center gap-3 text-xs text-stone-600 font-semibold pt-1 flex-wrap">
-                <button onclick="toggleFeedbackModal()" class="hover:text-sage-600 underline decoration-dotted">Feedback</button>
-                <span>•</span>
-                <button onclick="toggleTipModal()" class="hover:text-amber-600 underline decoration-dotted">Tip Jar</button>
-                <span>•</span>
-                <!-- Visitor Badge -->
-                <span class="inline-flex items-center gap-1.5 bg-white border border-stone-200 px-3 py-1 rounded-full text-[11px] font-bold text-stone-700 shadow-sm">
-                    <span>👁️</span>
-                    <span id="visitor-count">1,248</span>
-                    <span class="text-[10px] text-stone-400 font-normal">views</span>
-                    <span id="unique-visitor-tag" class="hidden text-[9px] bg-sage-100 text-sage-800 px-1.5 py-0.2 rounded-full font-bold">New Visitor</span>
-                </span>
-
+            <!-- Interactive Links -->
+            <div class="flex items-center justify-center gap-3 text-xs text-stone-700 font-semibold pt-1 flex-wrap">
+                <button type="button" onclick="toggleFeedbackModal(this)" class="min-h-[36px] px-2 py-1.5 hover:text-sage-800 underline decoration-dotted">Feedback</button>
+                <span aria-hidden="true">•</span>
+                <button type="button" onclick="toggleTipModal(this)" class="min-h-[36px] px-2 py-1.5 hover:text-amber-800 underline decoration-dotted">Tip Jar</button>
             </div>
 
-            <p class="text-[10px] text-stone-400 font-medium pt-1">
-                © Re-Poopulate Platform • getrepoopulate.com (Updated Oct 2026)
+            <p class="text-[11px] text-stone-600 leading-relaxed max-w-xl mx-auto">
+                Includes global recovery staples from Chinese, Indian, Korean, and Japanese cuisines (Oct 2026). Cookieless aggregate page counts via Vercel Web Analytics &amp; GoatCounter; saved pins stay locally in your browser.
+            </p>
+
+            <p class="text-[11px] text-stone-600 font-medium">
+                © Re-Poopulate Platform • getrepoopulate.com
             </p>
         </div>
     </footer>
@@ -1991,25 +2019,77 @@
         };
 
         // App State
+        const QUICK_START_LIMIT = 6;
         let currentTrack = 'colonoscopy';
         let currentPhaseIndex = 0;
         let activeFilter = 'all';
         let activeDiet = 'all'; // 'all', 'veg', 'vegan', 'gf'
-        let savedFoods = JSON.parse(localStorage.getItem('repoopulate_saved_foods') || '[]');
+        let showAllRecommended = false;
+        let lastModalTrigger = null;
+
+        function loadSavedFoods() {
+            try {
+                const raw = JSON.parse(localStorage.getItem('repoopulate_saved_foods') || '[]');
+                if (!Array.isArray(raw)) return [];
+                const deduped = Array.from(new Set(raw.filter(id => typeof id === 'string' && id.trim().length > 0)));
+                if (deduped.length !== raw.length) {
+                    localStorage.setItem('repoopulate_saved_foods', JSON.stringify(deduped));
+                }
+                return deduped;
+            } catch (_) {
+                return [];
+            }
+        }
+
+        let savedFoods = loadSavedFoods();
+
+        function getUniqueSavedItems() {
+            const seen = new Map();
+            Object.values(TRACKS).forEach(t => {
+                t.phases.forEach(p => {
+                    p.foods.forEach(f => {
+                        if (savedFoods.includes(f.id) && !seen.has(f.id)) {
+                            seen.set(f.id, f);
+                        }
+                    });
+                });
+            });
+            return Array.from(seen.values());
+        }
 
         // Initialize App
         window.addEventListener('DOMContentLoaded', () => {
             setTrack('colonoscopy');
             updateSavedCountBadge();
-            initVisitorCounter();
+
+            // Close open modals on Escape and restore focus
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    const anyOpen = ['saved-plan-modal', 'feedback-modal', 'tip-modal', 'pwa-modal']
+                        .some(id => !document.getElementById(id).classList.contains('hidden'));
+                    if (anyOpen) {
+                        closeAllModals();
+                    }
+                }
+            });
+
+            // Close modal on backdrop click
+            ['saved-plan-modal', 'feedback-modal', 'tip-modal', 'pwa-modal'].forEach(id => {
+                const modal = document.getElementById(id);
+                if (modal) {
+                    modal.addEventListener('click', (e) => {
+                        if (e.target === modal) closeAllModals();
+                    });
+                }
+            });
         });
 
-        // Local Storage Bookmarking Logic
+        // Local Storage Bookmarking Logic (Deduplicated by unique ID)
         function toggleSaveFood(foodId) {
             if (savedFoods.includes(foodId)) {
                 savedFoods = savedFoods.filter(id => id !== foodId);
             } else {
-                savedFoods.push(foodId);
+                savedFoods = Array.from(new Set([...savedFoods, foodId]));
             }
             localStorage.setItem('repoopulate_saved_foods', JSON.stringify(savedFoods));
             updateSavedCountBadge();
@@ -2026,21 +2106,14 @@
             const listEl = document.getElementById('saved-foods-list');
             if (!listEl) return;
 
-            let allFoods = [];
-            Object.values(TRACKS).forEach(t => {
-                t.phases.forEach(p => {
-                    allFoods = allFoods.concat(p.foods);
-                });
-            });
-
-            const savedItems = allFoods.filter(f => savedFoods.includes(f.id));
+            const savedItems = getUniqueSavedItems();
 
             if (savedItems.length === 0) {
                 listEl.innerHTML = `
-                    <div class="text-center py-8 text-stone-400 space-y-2">
-                        <p class="text-3xl">📌</p>
+                    <div class="text-center py-8 text-stone-600 space-y-2">
+                        <p class="text-3xl" aria-hidden="true">📌</p>
                         <p class="text-xs font-semibold">No foods saved yet.</p>
-                        <p class="text-[10px]">Click the pin icon on any food card to add it to your custom plan.</p>
+                        <p class="text-xs text-stone-600">Click the pin icon on any food card to add it to your custom plan.</p>
                     </div>
                 `;
                 return;
@@ -2052,10 +2125,10 @@
                 item.className = "flex items-center justify-between p-3 bg-stone-50 border border-stone-200 rounded-xl text-xs";
                 item.innerHTML = `
                     <div>
-                        <span class="text-[9px] uppercase font-bold text-stone-400 block">${food.category}</span>
-                        <h5 class="font-bold text-stone-800">${food.name}</h5>
+                        <span class="text-[10px] uppercase font-bold text-stone-600 block">${food.category}</span>
+                        <div class="font-bold text-stone-900">${food.name}</div>
                     </div>
-                    <button onclick="toggleSaveFood('${food.id}')" class="text-xs font-bold text-rose-500 hover:text-rose-700 px-2 py-1">
+                    <button type="button" onclick="toggleSaveFood('${food.id}')" aria-label="Remove ${food.name} from saved plan" class="min-h-[36px] text-xs font-bold text-rose-700 hover:text-rose-900 px-2.5 py-1.5 rounded-lg">
                         Remove
                     </button>
                 `;
@@ -2063,48 +2136,19 @@
             });
         }
 
-        // Improved Dual-Tracking Visitor Counter Logic
-        function initVisitorCounter() {
-            const BASE_OFFSET = 1248; // Historical baseline starting point
-            
-            // 1. Session & Pageview Tracking
-            let totalViews = parseInt(localStorage.getItem('repoopulate_total_views') || '0');
-            totalViews += 1;
-            localStorage.setItem('repoopulate_total_views', totalViews.toString());
-
-            // 2. Unique Visitor Device Detection
-            let isNewVisitor = false;
-            if (!localStorage.getItem('repoopulate_visitor_has_visited')) {
-                localStorage.setItem('repoopulate_visitor_has_visited', 'true');
-                localStorage.setItem('repoopulate_first_visit_timestamp', new Date().toISOString());
-                isNewVisitor = true;
-            }
-
-            // Calculate total displayed count
-            const displayCount = BASE_OFFSET + totalViews;
-
-            // Render to DOM
-            const counterEl = document.getElementById('visitor-count');
-            if (counterEl) {
-                counterEl.innerText = displayCount.toLocaleString();
-            }
-
-            const tagEl = document.getElementById('unique-visitor-tag');
-            if (tagEl && isNewVisitor) {
-                tagEl.classList.remove('hidden');
-            }
-        }
-
         function setTrack(trackKey) {
             currentTrack = trackKey;
             currentPhaseIndex = 0;
+            showAllRecommended = false;
 
             document.querySelectorAll('.track-btn').forEach(btn => {
-                btn.className = "track-btn py-2.5 px-2 rounded-xl text-xs sm:text-sm font-medium text-stone-600 transition-all text-center flex flex-col sm:flex-row items-center justify-center gap-1.5 hover:text-stone-900";
+                btn.setAttribute('aria-pressed', 'false');
+                btn.className = "track-btn min-h-[44px] py-2 px-2 rounded-xl text-xs sm:text-sm font-medium text-stone-700 transition-all text-center flex flex-col sm:flex-row items-center justify-center gap-1 hover:text-stone-900";
             });
             const activeBtn = document.getElementById(`btn-${trackKey}`);
             if (activeBtn) {
-                activeBtn.className = "track-btn py-2.5 px-2 rounded-xl text-xs sm:text-sm font-bold transition-all text-center flex flex-col sm:flex-row items-center justify-center gap-1.5 shadow-sm bg-white text-sage-800 border border-stone-200";
+                activeBtn.setAttribute('aria-pressed', 'true');
+                activeBtn.className = "track-btn min-h-[44px] py-2 px-2 rounded-xl text-xs sm:text-sm font-bold transition-all text-center flex flex-col sm:flex-row items-center justify-center gap-1 shadow-sm bg-white text-sage-800 border control-border";
             }
 
             const summaryEl = document.getElementById('track-summary-text');
@@ -2120,11 +2164,13 @@
         function setDiet(dietType) {
             activeDiet = dietType;
             document.querySelectorAll('.diet-btn').forEach(btn => {
-                btn.className = "diet-btn flex-1 py-1.5 px-2 rounded-xl font-medium text-stone-600 hover:text-stone-900 transition-all text-center whitespace-nowrap";
+                btn.setAttribute('aria-pressed', 'false');
+                btn.className = "diet-btn flex-1 min-h-[38px] py-1.5 px-2.5 rounded-xl font-medium text-stone-700 hover:text-stone-900 transition-all text-center whitespace-nowrap";
             });
             const activeBtn = document.getElementById(`diet-${dietType}`);
             if (activeBtn) {
-                activeBtn.className = "diet-btn flex-1 py-1.5 px-2 rounded-xl font-bold transition-all text-center bg-stone-900 text-white shadow-sm whitespace-nowrap";
+                activeBtn.setAttribute('aria-pressed', 'true');
+                activeBtn.className = "diet-btn flex-1 min-h-[38px] py-1.5 px-2.5 rounded-xl font-bold transition-all text-center bg-stone-900 text-white shadow-sm whitespace-nowrap";
             }
             renderFoods();
         }
@@ -2137,11 +2183,13 @@
             phases.forEach((phase, idx) => {
                 const isSelected = idx === currentPhaseIndex;
                 const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
                 btn.onclick = () => selectPhase(idx);
-                btn.className = `flex-1 min-w-[140px] px-3 py-2 rounded-xl text-xs font-bold transition-all border text-center ${
+                btn.className = `flex-1 min-w-[140px] min-h-[44px] px-3 py-2 rounded-xl text-xs font-bold transition-all border text-center ${
                     isSelected 
-                    ? 'bg-sage-500 text-white border-sage-600 shadow-sm' 
-                    : 'bg-white text-stone-600 border-stone-200 hover:bg-stone-50'
+                    ? 'bg-sage-600 text-white border-sage-800 shadow-sm' 
+                    : 'bg-white text-stone-700 control-border hover:bg-stone-50'
                 }`;
                 btn.innerText = phase.label;
                 phaseContainer.appendChild(btn);
@@ -2150,6 +2198,7 @@
 
         function selectPhase(index) {
             currentPhaseIndex = index;
+            showAllRecommended = false;
             renderPhases();
             renderPhaseContext();
             renderFoods();
@@ -2165,13 +2214,97 @@
             if(gbEl) gbEl.innerHTML = `<strong>Nervous System:</strong> ${phase.gutBrainStatus || 'Calibrating...'}`;
         }
 
-        function setFilter(filter) {
+        function setFilter(filter, btnEl) {
             activeFilter = filter;
             document.querySelectorAll('.filter-chip').forEach(chip => {
-                chip.className = "filter-chip px-3 py-1.5 rounded-full font-medium text-stone-600 bg-white border border-stone-200 hover:bg-stone-50";
+                const isMatch = btnEl ? chip === btnEl : chip.dataset.filter === filter;
+                chip.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
+                chip.className = isMatch
+                    ? "filter-chip min-h-[38px] px-3.5 py-1.5 rounded-full font-semibold transition-colors bg-stone-900 text-white border border-stone-900"
+                    : "filter-chip min-h-[38px] px-3.5 py-1.5 rounded-full font-medium text-stone-700 bg-white border control-border hover:bg-stone-50";
             });
-            event.target.className = "filter-chip px-3 py-1.5 rounded-full font-semibold transition-colors bg-stone-900 text-white";
             renderFoods();
+        }
+
+        function resetFilters() {
+            const searchInput = document.getElementById('food-search');
+            if (searchInput) searchInput.value = '';
+            showAllRecommended = false;
+            activeDiet = 'all';
+            activeFilter = 'all';
+            setDiet('all');
+            setFilter('all');
+        }
+
+        function toggleShowAllRecommended() {
+            showAllRecommended = !showAllRecommended;
+            renderFoods();
+        }
+
+        function buildFoodCard(food, cardKey) {
+            const card = document.createElement('div');
+            card.className = "bg-white border border-stone-200/80 rounded-2xl p-4 shadow-sm hover:shadow-md transition-shadow space-y-2.5";
+
+            let badgeStyle = "bg-emerald-50 text-emerald-700 border-emerald-200";
+            let badgeIcon = "✅";
+            if (food.rating === 'Caution') {
+                badgeStyle = "bg-amber-50 text-amber-700 border-amber-200";
+                badgeIcon = "⚠️";
+            } else if (food.rating === 'Avoid') {
+                badgeStyle = "bg-rose-50 text-rose-700 border-rose-200";
+                badgeIcon = "🛑";
+            }
+
+            let dietBadges = "";
+            if (food.glutenFree) {
+                dietBadges += `<span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-200">🌾 GF</span> `;
+            }
+            if (food.vegan) {
+                dietBadges += `<span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">🌿 Vegan</span>`;
+            } else if (food.vegetarian) {
+                dietBadges += `<span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-lime-100 text-lime-800 border border-lime-200">🌱 Veg</span>`;
+            }
+
+            const isSaved = savedFoods.includes(food.id);
+            const pinLabel = isSaved ? `Remove ${food.name} from My Recovery Plan` : `Save ${food.name} to My Recovery Plan`;
+
+            card.innerHTML = `
+                <div class="flex items-start justify-between gap-2">
+                    <div>
+                        <div class="flex items-center gap-1.5 mb-0.5 flex-wrap">
+                            <span class="text-[10px] font-bold tracking-wider uppercase text-stone-600 block">${food.category}</span>
+                            ${dietBadges}
+                        </div>
+                        <h4 class="font-extrabold text-stone-900 text-base">${food.name}</h4>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <button type="button" onclick="toggleSaveFood('${food.id}')" aria-pressed="${isSaved ? 'true' : 'false'}" aria-label="${pinLabel}" title="${pinLabel}" class="min-h-[38px] min-w-[38px] flex items-center justify-center p-1.5 rounded-xl border transition-colors ${isSaved ? 'bg-sage-100 border-sage-600 text-sage-800' : 'bg-stone-50 control-border text-stone-700 hover:text-stone-900'}">
+                            <span aria-hidden="true">${isSaved ? '📌' : '📍'}</span>
+                        </button>
+                        <span class="inline-flex items-center gap-1 text-xs font-bold px-2.5 py-1 rounded-full border ${badgeStyle}">
+                            <span aria-hidden="true">${badgeIcon}</span>
+                            <span>${food.rating}</span>
+                        </span>
+                    </div>
+                </div>
+
+                <p class="text-xs sm:text-sm text-stone-700 font-medium leading-relaxed">
+                    ${food.summary}
+                </p>
+
+                <div class="pt-1.5 border-t border-stone-100">
+                    <button type="button" id="btn-science-${cardKey}" onclick="toggleScience('${cardKey}')" aria-expanded="false" aria-controls="science-${cardKey}"
+                        class="min-h-[36px] py-1.5 text-xs font-bold text-sage-800 hover:text-stone-900 inline-flex items-center gap-1.5 transition-colors">
+                        <span>Geek Out 🧪</span>
+                        <span id="arrow-${cardKey}" class="text-[10px] inline-block transition-transform duration-150" aria-hidden="true">▼</span>
+                    </button>
+                    <div id="science-${cardKey}" class="hidden mt-1.5 p-3 bg-sage-50/70 border border-sage-200 rounded-xl text-xs text-stone-700 leading-relaxed space-y-1">
+                        <span class="font-bold text-sage-800 block">Biochemical Mechanics:</span>
+                        <p>${food.science}</p>
+                    </div>
+                </div>
+            `;
+            return card;
         }
 
         function renderFoods() {
@@ -2180,8 +2313,14 @@
 
             const phase = TRACKS[currentTrack].phases[currentPhaseIndex];
             const searchQuery = document.getElementById('food-search').value.toLowerCase().trim();
+            const isFiltered = searchQuery.length > 0 || activeFilter !== 'all' || activeDiet !== 'all';
 
-            let foods = phase.foods.filter(food => {
+            const activeResetBtn = document.getElementById('active-reset-btn');
+            if (activeResetBtn) {
+                activeResetBtn.classList.toggle('hidden', !isFiltered);
+            }
+
+            const foods = phase.foods.filter(food => {
                 const matchesSearch = food.name.toLowerCase().includes(searchQuery) || 
                                    food.category.toLowerCase().includes(searchQuery) ||
                                    food.summary.toLowerCase().includes(searchQuery);
@@ -2198,84 +2337,96 @@
             if (foods.length === 0) {
                 foodGrid.innerHTML = `
                     <div class="bg-white rounded-2xl p-6 text-center border border-stone-200 space-y-3">
-                        <p class="text-3xl">🔍</p>
+                        <p class="text-3xl" aria-hidden="true">🔍</p>
                         <p class="font-bold text-stone-800 text-sm">No food recommendations found</p>
-                        <p class="text-xs text-stone-500 max-w-sm mx-auto">Try adjusting your search query, or request this food to be reviewed by our team!</p>
-                        <button onclick="toggleFeedbackModal()" class="mt-2 px-4 py-2 bg-sage-50 hover:bg-sage-100 border border-sage-200 text-sage-800 font-bold rounded-xl text-xs transition-colors">
-                            💡 Suggest this food to add
-                        </button>
+                        <p class="text-xs text-stone-600 max-w-sm mx-auto">Try resetting your search or filters, or request this food to be reviewed by our team.</p>
+                        <div class="pt-1 flex flex-wrap items-center justify-center gap-2">
+                            <button type="button" onclick="resetFilters()" class="min-h-[38px] px-4 py-2 bg-stone-900 hover:bg-stone-700 text-white font-bold rounded-xl text-xs transition-colors">
+                                ↺ Reset filters
+                            </button>
+                            <button type="button" onclick="toggleFeedbackModal(this)" class="min-h-[38px] px-4 py-2 bg-sage-50 hover:bg-sage-100 border control-border text-sage-800 font-bold rounded-xl text-xs transition-colors">
+                                💡 Suggest this food to add
+                            </button>
+                        </div>
                     </div>
                 `;
                 return;
             }
 
-            foods.forEach((food, idx) => {
-                const card = document.createElement('div');
-                card.className = "bg-white border border-stone-200/80 rounded-2xl p-4 shadow-sm hover:shadow-md transition-shadow space-y-3";
+            // When Search or any Diet/Protocol filter is active, auto-expand all matching items
+            if (isFiltered) {
+                foods.forEach((food, idx) => {
+                    foodGrid.appendChild(buildFoodCard(food, `${currentTrack}-${currentPhaseIndex}-f-${idx}`));
+                });
+                return;
+            }
 
-                let badgeStyle = "bg-emerald-50 text-emerald-700 border-emerald-200";
-                let badgeIcon = "✅";
-                if (food.rating === 'Caution') {
-                    badgeStyle = "bg-amber-50 text-amber-700 border-amber-200";
-                    badgeIcon = "⚠️";
-                } else if (food.rating === 'Avoid') {
-                    badgeStyle = "bg-rose-50 text-rose-700 border-rose-200";
-                    badgeIcon = "🛑";
-                }
+            // Default Option 1 Hybrid View: Quick-Start Recommended Staples + Collapsible Caution / Avoid drawers
+            const recommended = foods.filter(f => f.rating === 'Recommended');
+            const caution = foods.filter(f => f.rating === 'Caution');
+            const avoid = foods.filter(f => f.rating === 'Avoid');
 
-                let dietBadges = "";
-                if (food.glutenFree) {
-                    dietBadges += `<span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-200">🌾 GF</span> `;
-                }
-                if (food.vegan) {
-                    dietBadges += `<span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">🌿 Vegan</span>`;
-                } else if (food.vegetarian) {
-                    dietBadges += `<span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-lime-100 text-lime-800 border border-lime-200">🌱 Veg</span>`;
-                }
+            const visibleRecommended = showAllRecommended ? recommended : recommended.slice(0, QUICK_START_LIMIT);
 
-                const isSaved = savedFoods.includes(food.id);
-
-                card.innerHTML = `
-                    <div class="flex items-start justify-between gap-2">
-                        <div>
-                            <div class="flex items-center gap-1.5 mb-0.5 flex-wrap">
-                                <span class="text-[10px] font-bold tracking-wider uppercase text-stone-400 block">${food.category}</span>
-                                ${dietBadges}
-                            </div>
-                            <h4 class="font-extrabold text-stone-900 text-base">${food.name}</h4>
-                        </div>
-                        <div class="flex items-center gap-1.5 shrink-0">
-                            <button onclick="toggleSaveFood('${food.id}')" title="Save to My Recovery Plan" class="p-1.5 rounded-xl border transition-colors ${isSaved ? 'bg-sage-100 border-sage-300 text-sage-800' : 'bg-stone-50 border-stone-200 text-stone-400 hover:text-stone-600'}">
-                                ${isSaved ? '📌' : '📍'}
-                            </button>
-                            <span class="inline-flex items-center gap-1 text-xs font-bold px-2.5 py-1 rounded-full border ${badgeStyle}">
-                                <span>${badgeIcon}</span>
-                                <span>${food.rating}</span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <p class="text-xs sm:text-sm text-stone-700 font-medium leading-relaxed">
-                        ${food.summary}
-                    </p>
-
-                    <div class="pt-2 border-t border-stone-100">
-                        <button onclick="toggleScience('${currentTrack}-${currentPhaseIndex}-${idx}')" 
-                            class="text-xs font-bold text-sage-600 hover:text-sage-800 flex items-center gap-1 transition-colors">
-                            <span>Geek Out 🧪</span>
-                            <span id="arrow-${currentTrack}-${currentPhaseIndex}-${idx}" class="text-[10px] transition-transform">▼</span>
-                        </button>
-                        <div id="science-${currentTrack}-${currentPhaseIndex}-${idx}" class="hidden mt-2 p-3 bg-sage-50/70 border border-sage-100 rounded-xl text-xs text-stone-700 leading-relaxed space-y-1">
-                            <span class="font-bold text-sage-800 block">Biochemical Mechanics:</span>
-                            <p>${food.science}</p>
-                        </div>
-                    </div>
+            if (recommended.length > 0) {
+                const headingRow = document.createElement('div');
+                headingRow.className = "flex items-center justify-between pt-1";
+                headingRow.innerHTML = `
+                    <span class="text-xs font-bold uppercase tracking-wider text-stone-600">
+                        ✅ Quick-Start Staples (${visibleRecommended.length} of ${recommended.length} Recommended)
+                    </span>
                 `;
-                foodGrid.appendChild(card);
-            });
+                foodGrid.appendChild(headingRow);
+
+                visibleRecommended.forEach((food, idx) => {
+                    foodGrid.appendChild(buildFoodCard(food, `${currentTrack}-${currentPhaseIndex}-rec-${idx}`));
+                });
+
+                if (recommended.length > QUICK_START_LIMIT) {
+                    const toggleBtn = document.createElement('button');
+                    toggleBtn.type = 'button';
+                    toggleBtn.id = 'toggle-all-recommended';
+                    toggleBtn.setAttribute('aria-expanded', showAllRecommended ? 'true' : 'false');
+                    toggleBtn.onclick = toggleShowAllRecommended;
+                    toggleBtn.className = "w-full min-h-[42px] py-2.5 px-4 bg-white hover:bg-sage-50 border control-border rounded-2xl text-xs font-bold text-sage-800 transition-colors shadow-sm";
+                    toggleBtn.innerText = showAllRecommended
+                        ? `Show fewer (top ${QUICK_START_LIMIT} staples)`
+                        : `Show all ${recommended.length} recommended`;
+                    foodGrid.appendChild(toggleBtn);
+                }
+            }
+
+            function appendDrawer(items, id, icon, label, badgeClass) {
+                if (items.length === 0) return;
+                const details = document.createElement('details');
+                details.id = id;
+                details.className = "protocol-drawer bg-white border control-border rounded-2xl shadow-sm overflow-hidden";
+                details.innerHTML = `
+                    <summary class="min-h-[44px] px-4 py-3 flex items-center justify-between gap-2 font-bold text-xs sm:text-sm text-stone-900 hover:bg-stone-50 transition-colors">
+                        <span class="inline-flex items-center gap-2">
+                            <span aria-hidden="true">${icon}</span>
+                            <span>${label} (${items.length})</span>
+                        </span>
+                        <span class="inline-flex items-center gap-2">
+                            <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full border ${badgeClass}">Tap to expand</span>
+                            <span class="drawer-chevron text-[10px] text-stone-600 inline-block transition-transform duration-150" aria-hidden="true">▼</span>
+                        </span>
+                    </summary>
+                `;
+                const inner = document.createElement('div');
+                inner.className = "p-3 pt-1 space-y-3 bg-[#FAF7F2]/60 border-t border-stone-200/80";
+                items.forEach((food, idx) => {
+                    inner.appendChild(buildFoodCard(food, `${currentTrack}-${currentPhaseIndex}-${id}-${idx}`));
+                });
+                details.appendChild(inner);
+                foodGrid.appendChild(details);
+            }
+
+            appendDrawer(caution, 'drawer-caution', '⚠️', 'Caution', 'bg-amber-50 text-amber-700 border-amber-200');
+            appendDrawer(avoid, 'drawer-avoid', '🛑', 'Avoid', 'bg-rose-50 text-rose-700 border-rose-200');
         }
 
-        // Printable Discharge Summary Generator
+        // Printable Discharge Summary Generator (Deduplicated saved items + print-section page-break protection)
         function triggerPrintSummary() {
             const track = TRACKS[currentTrack];
             document.getElementById('print-track-title').innerText = `${track.name} — ${track.subtitle}`;
@@ -2290,8 +2441,8 @@
             const recPhase2 = p2 ? p2.foods.filter(f => f.rating === 'Recommended') : [];
 
             let html = `
-                <div class="border rounded-xl p-4 bg-stone-50">
-                    <h3 class="font-bold text-base border-b pb-2 mb-3">🛒 Immediate Grocery Shopping List (Phases 1 & 2 Focus)</h3>
+                <div class="print-section border rounded-xl p-4 bg-stone-50">
+                    <h3 class="font-bold text-base border-b pb-2 mb-3">🛒 Immediate Grocery Shopping List (Phases 1 &amp; 2 Focus)</h3>
                     <div class="grid grid-cols-2 gap-4">
                         <div>
                             <h4 class="font-bold text-xs text-green-800 uppercase tracking-wider mb-2">${p1.label}</h4>
@@ -2313,22 +2464,19 @@
             const avoidFoods = p1.foods.filter(f => f.rating === 'Avoid');
             if (avoidFoods.length > 0) {
                 html += `
-                    <div class="border border-red-200 rounded-xl p-4 bg-red-50/50">
+                    <div class="print-section border border-red-200 rounded-xl p-4 bg-red-50/50">
                         <h3 class="font-bold text-xs text-red-800 uppercase tracking-wider mb-2">🛑 Items to Avoid During Early Recovery</h3>
                         <ul class="list-disc list-inside space-y-1 text-xs text-gray-700">
-                            ${avoidFoods.map(f => `<li><strong>${f.name}</strong> —${f.summary}</li>`).join('')}
+                            ${avoidFoods.map(f => `<li><strong>${f.name}</strong> — ${f.summary}</li>`).join('')}
                         </ul>
                     </div>
                 `;
             }
 
-            let allFoods = [];
-            Object.values(TRACKS).forEach(t => t.phases.forEach(p => allFoods = allFoods.concat(p.foods)));
-            const savedItems = allFoods.filter(f => savedFoods.includes(f.id));
-
+            const savedItems = getUniqueSavedItems();
             if (savedItems.length > 0) {
                 html += `
-                    <div class="border rounded-xl p-4 bg-yellow-50/50">
+                    <div class="print-section border rounded-xl p-4 bg-yellow-50/50">
                         <h3 class="font-bold text-xs text-amber-800 uppercase tracking-wider mb-2">📌 Your Bookmarked Favorites</h3>
                         <ul class="list-disc list-inside space-y-1 text-xs text-gray-700">
                             ${savedItems.map(f => `<li><strong>${f.name}</strong> (${f.category})</li>`).join('')}
@@ -2344,37 +2492,64 @@
         function toggleScience(id) {
             const panel = document.getElementById(`science-${id}`);
             const arrow = document.getElementById(`arrow-${id}`);
-            if (panel.classList.contains('hidden')) {
-                panel.classList.remove('hidden');
-                arrow.style.transform = 'rotate(180deg)';
+            const btn = document.getElementById(`btn-science-${id}`);
+            if (!panel) return;
+            const willOpen = panel.classList.contains('hidden');
+            panel.classList.toggle('hidden', !willOpen);
+            if (arrow) arrow.style.transform = willOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+            if (btn) btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+        }
+
+        function openModalById(modalId, triggerEl) {
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            const isCurrentlyHidden = modal.classList.contains('hidden');
+            if (isCurrentlyHidden) {
+                lastModalTrigger = triggerEl || document.activeElement;
+                ['saved-plan-modal', 'feedback-modal', 'tip-modal', 'pwa-modal'].forEach(id => {
+                    if (id !== modalId) document.getElementById(id).classList.add('hidden');
+                });
+                modal.classList.remove('hidden');
+                const firstFocusable = modal.querySelector('button, [href], textarea, input');
+                if (firstFocusable) firstFocusable.focus();
             } else {
-                panel.classList.add('hidden');
-                arrow.style.transform = 'rotate(0deg)';
+                closeAllModals();
             }
         }
 
-        function togglePwaModal() {
-            document.getElementById('pwa-modal').classList.toggle('hidden');
+        function closeAllModals() {
+            ['saved-plan-modal', 'feedback-modal', 'tip-modal', 'pwa-modal'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.classList.add('hidden');
+            });
+            if (lastModalTrigger && typeof lastModalTrigger.focus === 'function') {
+                lastModalTrigger.focus();
+            }
+            lastModalTrigger = null;
         }
 
-        function toggleSavedPlanModal() {
+        function togglePwaModal(triggerEl) {
+            openModalById('pwa-modal', triggerEl);
+        }
+
+        function toggleSavedPlanModal(triggerEl) {
             renderSavedFoodsList();
-            document.getElementById('saved-plan-modal').classList.toggle('hidden');
+            openModalById('saved-plan-modal', triggerEl);
         }
 
-        function toggleFeedbackModal() {
-            document.getElementById('feedback-modal').classList.toggle('hidden');
+        function toggleFeedbackModal(triggerEl) {
+            openModalById('feedback-modal', triggerEl);
         }
 
-        function toggleTipModal() {
-            document.getElementById('tip-modal').classList.toggle('hidden');
+        function toggleTipModal(triggerEl) {
+            openModalById('tip-modal', triggerEl);
         }
 
         function sendFeedback(e) {
             e.preventDefault();
             const msg = document.getElementById('feedback-message').value;
             window.location.href = `mailto:david.mikosz@gmail.com?subject=getrepoopulate.com%20Feedback&body=${encodeURIComponent(msg)}`;
-            toggleFeedbackModal();
+            closeAllModals();
         }
     </script>
 
