@@ -106,6 +106,12 @@
         details.protocol-drawer[open] .drawer-chevron {
             transform: rotate(180deg);
         }
+        details.protocol-drawer[open] .drawer-hint-closed {
+            display: none;
+        }
+        details.protocol-drawer:not([open]) .drawer-hint-open {
+            display: none;
+        }
 
         .custom-scrollbar::-webkit-scrollbar {
             height: 4px;
@@ -151,21 +157,21 @@
 <body class="font-sans text-stone-800 h-full flex flex-col antialiased bg-[#FAF7F2] selection:bg-sage-100">
 
     <header class="bg-white border-b border-oat-dark shadow-sm sticky top-0 z-40">
-        <div class="max-w-3xl mx-auto px-4 py-2.5 sm:px-6 flex items-center justify-between gap-2">
+        <div class="max-w-3xl mx-auto px-4 py-2.5 sm:px-6 flex items-center justify-between gap-3">
             <div class="flex items-center space-x-2.5 min-w-0">
                 <div class="w-9 h-9 rounded-2xl bg-sage-600 text-white flex items-center justify-center font-extrabold text-lg shadow-md shadow-sage-600/20 shrink-0" aria-hidden="true">
                     🦠
                 </div>
                 <div class="min-w-0">
                     <div class="flex items-center gap-2 flex-wrap">
-                        <h1 class="text-lg sm:text-xl font-extrabold text-stone-900 tracking-tight leading-none">
+                        <h1 class="text-lg sm:text-xl font-extrabold text-stone-900 tracking-tight leading-none whitespace-nowrap">
                             Re-Poopulate
                         </h1>
                         <a href="https://fallow.garden/" class="hidden sm:inline-flex items-center text-[11px] font-semibold text-stone-600 hover:text-sage-800 underline decoration-dotted underline-offset-2 py-0.5">
                             Part of fallow.garden ↗
                         </a>
                     </div>
-                    <p class="text-xs font-semibold text-sage-600 mt-0.5 truncate">
+                    <p class="text-[11px] sm:text-xs font-semibold text-sage-600 mt-0.5 leading-tight">
                         Guided help to rebuild your gut biome.
                     </p>
                 </div>
@@ -181,40 +187,20 @@
                     <span aria-hidden="true">📌</span>
                     <span id="saved-count-badge" class="bg-sage-600 text-white px-1.5 py-0.5 rounded-full text-[10px]">0</span>
                 </button>
-                <button type="button" onclick="toggleTipModal(this)" aria-label="Support Re-Poopulate" title="Support Re-Poopulate" class="min-h-[38px] min-w-[38px] justify-center text-xs font-bold text-amber-900 bg-amber-50 hover:bg-amber-100 border control-border px-2.5 py-1.5 rounded-full transition-colors flex items-center gap-1">
-                    <span aria-hidden="true">☕</span>
-                    <span class="hidden sm:inline">Tip</span>
-                </button>
-                <button type="button" onclick="togglePwaModal(this)" aria-label="Install Re-Poopulate App" title="Install Re-Poopulate App" class="min-h-[38px] min-w-[38px] justify-center text-xs font-semibold text-stone-800 bg-oat hover:bg-oat-dark/60 border control-border px-2.5 py-1.5 rounded-full transition-colors flex items-center gap-1">
-                    <span aria-hidden="true">📲</span>
-                    <span class="hidden sm:inline">App</span>
-                </button>
             </div>
         </div>
     </header>
 
-    <!-- Section 1: Compact Hero & Companion Links -->
-    <section class="bg-gradient-to-b from-sage-600 to-sage-800 text-white py-3.5 px-4 shadow-inner">
-        <div class="max-w-2xl mx-auto text-center space-y-2">
-            <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center justify-center gap-1.5">
+    <!-- Section 1: Compact Hero -->
+    <section class="bg-gradient-to-b from-sage-600 to-sage-800 text-white py-3 px-4 shadow-inner">
+        <div class="max-w-2xl mx-auto text-center space-y-1">
+            <h2 class="text-sm sm:text-base font-extrabold tracking-tight flex items-center justify-center gap-1.5">
                 <span aria-hidden="true">🌱</span>
                 <span>Why your gut biome needs your help</span>
             </h2>
             <p class="text-xs sm:text-sm text-white font-medium leading-snug max-w-xl mx-auto">
-                Practical food guidance after a <strong class="underline decoration-sage-100/70">colonoscopy</strong>, <strong class="underline decoration-sage-100/70">antibiotics</strong>, or <strong class="underline decoration-sage-100/70">food poisoning</strong>.
+                Practical food guidance after a <strong class="underline decoration-sage-100/70">colonoscopy</strong>, <strong class="underline decoration-sage-100/70">antibiotics</strong>, or <strong class="underline decoration-sage-100/70">stomach bug</strong>.
             </p>
-            <div class="pt-0.5 flex flex-wrap items-center justify-center gap-2">
-                <a href="https://fallow.garden/episodes/multitudes/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 min-h-[38px] bg-white text-sage-800 hover:bg-sage-50 font-extrabold text-xs px-4 py-2 rounded-xl transition-all shadow-sm">
-                    <span aria-hidden="true">📊</span>
-                    <span>Interactive Science Deck</span>
-                    <span aria-hidden="true">→</span>
-                </a>
-                <a href="https://youaremorethanyou.com/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 min-h-[38px] bg-sage-800 hover:bg-stone-900 text-white font-extrabold text-xs px-4 py-2 rounded-xl transition-all border border-white/40 shadow-sm">
-                    <span aria-hidden="true">🎙️</span>
-                    <span>Companion Podcast</span>
-                    <span aria-hidden="true">↗</span>
-                </a>
-            </div>
         </div>
     </section>
 
@@ -238,16 +224,8 @@
                     </button>
                     <button type="button" onclick="setTrack('poisoning')" id="btn-poisoning" aria-pressed="false" class="track-btn min-h-[44px] py-2 px-2 rounded-xl text-xs sm:text-sm font-medium text-stone-700 transition-all text-center flex flex-col sm:flex-row items-center justify-center gap-1 hover:text-stone-900">
                         <span aria-hidden="true">🤢</span>
-                        <span class="truncate">Food Bug</span>
+                        <span class="truncate">Stomach Bug</span>
                     </button>
-                </div>
-
-                <!-- Track Intro Summary Banner -->
-                <div id="track-summary-card" class="bg-sage-50/80 border border-sage-200/80 p-3 rounded-2xl flex items-start space-x-2.5 shadow-sm">
-                    <div class="text-lg shrink-0" aria-hidden="true">💡</div>
-                    <p id="track-summary-text" class="text-xs sm:text-sm text-stone-700 font-medium leading-relaxed">
-                        Loading overview...
-                    </p>
                 </div>
             </div>
 
@@ -267,7 +245,7 @@
             </div>
         </nav>
 
-        <!-- Current Phase Context Banner -->
+        <!-- Unified Track & Phase Context Banner -->
         <div id="phase-context-card" class="bg-white p-3.5 rounded-2xl border border-oat-dark/60 shadow-sm flex items-start space-x-3">
             <div class="text-xl p-1.5 bg-sage-50 rounded-xl text-sage-600 shrink-0" aria-hidden="true">
                 🌱
@@ -463,11 +441,21 @@
     <footer id="disclaimer" class="mt-auto bg-oat/50 border-t border-oat-dark py-6 px-4">
         <div class="max-w-3xl mx-auto space-y-4 text-center">
             
-            <!-- Zone II Anthology Callout -->
-            <div class="bg-white/70 border border-stone-200/80 rounded-2xl p-3.5 max-w-lg mx-auto text-xs text-stone-700 space-y-1.5">
+            <!-- Zone II Anthology & Companion Callout -->
+            <div class="bg-white/70 border border-stone-200/80 rounded-2xl p-4 max-w-lg mx-auto text-xs text-stone-700 space-y-2.5">
                 <p class="font-semibold text-stone-900">
                     🌿 <a href="https://fallow.garden/" class="underline underline-offset-2 hover:text-sage-800 py-1 inline-block">Part of fallow.garden ↗</a> — Zone II Companion Tools
                 </p>
+                <div class="flex flex-wrap items-center justify-center gap-2">
+                    <a href="https://fallow.garden/episodes/multitudes/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 min-h-[38px] bg-sage-50 hover:bg-sage-100 text-sage-800 font-bold text-xs px-3.5 py-2 rounded-xl border control-border transition-colors">
+                        <span aria-hidden="true">📊</span>
+                        <span>Interactive Science Deck →</span>
+                    </a>
+                    <a href="https://youaremorethanyou.com/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 min-h-[38px] bg-sage-50 hover:bg-sage-100 text-sage-800 font-bold text-xs px-3.5 py-2 rounded-xl border control-border transition-colors">
+                        <span aria-hidden="true">🎙️</span>
+                        <span>Companion Podcast ↗</span>
+                    </a>
+                </div>
                 <p class="text-xs text-stone-600 flex items-center justify-center flex-wrap gap-x-2 gap-y-1">
                     <a href="https://fallow.garden/episodes/multitudes/" class="underline hover:text-stone-900 py-1.5 px-1 inline-flex items-center min-h-[36px]">The Multitudes Within</a>
                     <span aria-hidden="true">•</span>
@@ -481,7 +469,7 @@
             <div class="bg-white/60 border border-stone-200/80 rounded-2xl p-3.5 max-w-xl mx-auto text-xs text-stone-700 leading-relaxed text-left space-y-1">
                 <p class="font-bold text-stone-800">⚖️ Research Distinction &amp; Disclaimer:</p>
                 <p>
-                    <strong>getrepoopulate.com</strong> is an independent educational and dietary self-care guide focusing exclusively on gentle food recovery (soothing broths, soluble pectins, and mild ferments). It is completely unaffiliated with, distinct from, and not related to the 2012–2013 synthetic stool substitute / fecal microbiota transplant (FMT) clinical research study colloquially titled <em>"RePOOPulate"</em> (Petrof et al.). This site does not provide medical advice or clinical protocols; always consult your physician or gastroenterologist regarding post-procedure recovery.
+                    <strong>getrepoopulate.com</strong> is an independent educational and dietary self-care guide focusing exclusively on gentle food recovery (soothing broths, soluble pectins, and mild ferments). It is unaffiliated with the 2012–2013 synthetic stool substitute / fecal microbiota transplant (FMT) clinical study colloquially titled <em>"RePOOPulate"</em> (Petrof et al.). This site does not provide medical advice; always consult your physician or gastroenterologist regarding post-procedure recovery.
                 </p>
             </div>
 
@@ -493,7 +481,9 @@
             <div class="flex items-center justify-center gap-3 text-xs text-stone-700 font-semibold pt-1 flex-wrap">
                 <button type="button" onclick="toggleFeedbackModal(this)" class="min-h-[36px] px-2 py-1.5 hover:text-sage-800 underline decoration-dotted">Feedback</button>
                 <span aria-hidden="true">•</span>
-                <button type="button" onclick="toggleTipModal(this)" class="min-h-[36px] px-2 py-1.5 hover:text-amber-800 underline decoration-dotted">Tip Jar</button>
+                <button type="button" onclick="toggleTipModal(this)" class="min-h-[36px] px-2 py-1.5 hover:text-amber-800 underline decoration-dotted">☕ Tip Jar</button>
+                <span aria-hidden="true">•</span>
+                <button type="button" onclick="togglePwaModal(this)" class="min-h-[36px] px-2 py-1.5 hover:text-sage-800 underline decoration-dotted">📲 Install App</button>
             </div>
 
             <p class="text-[11px] text-stone-600 leading-relaxed max-w-xl mx-auto">
@@ -501,7 +491,7 @@
             </p>
 
             <p class="text-[11px] text-stone-600 font-medium">
-                © Re-Poopulate Platform • getrepoopulate.com
+                © getrepoopulate.com
             </p>
         </div>
     </footer>
@@ -520,17 +510,8 @@
                         timeframe: "Hours 0 – 24",
                         title: "Protect the Mucosal Barrier",
                         description: "Your gut prep physically washed out mucus and enzymes. Focus on warm liquids, gentle electrolytes, and easy-to-absorb starch and protein.",
-                        gutBrainStatus: "Vagal tone is suppressed by fasting and clinical stress. Your enteric nervous system is hyper-sensitive; eat in absolute calm to prevent cramping.",
+                        gutBrainStatus: "Vagal tone is suppressed by fasting and clinical stress. Before your first bite, try 2 minutes of 4-4-4-4 box breathing to calm the gut and restore digestive blood flow.",
                         foods: [
-                            {
-                                id: "beh-box-breathing",
-                                name: "Parasympathetic Box Breathing (4-4-4-4)",
-                                category: "Behavioral Protocol",
-                                rating: "Recommended",
-                                vegetarian: true, vegan: true, glutenFree: true,
-                                summary: "Before your first bite, do 2 minutes of box breathing to restore digestive blood flow.",
-                                science: "Clinical stress restricts blood flow to the GI tract. Deep diaphragmatic breathing stimulates the vagus nerve, manually shifting the autonomic nervous system into 'rest and digest' mode to ensure enzymes and motility are ready."
-                            },
                             {
                                 id: "col-d1-4",
                                 name: "Plain White Rice Congee (Jook / Chook)",
@@ -1599,7 +1580,7 @@
                 ]
             },
             poisoning: {
-                name: "Post-Food Bug",
+                name: "Post-Stomach Bug",
                 subtitle: "7-Day Gastro Re-Entry Protocol",
                 summary: "Infectious gastroenteritis damages intestinal villi and strips brush-border enzymes (causing temporary lactose intolerance). Re-entry requires calming acute mucosal inflammation first, then binding stool before returning to full diet.",
                 phases: [
@@ -1609,17 +1590,8 @@
                         timeframe: "Hours 0 – 24",
                         title: "Settle Inflammation & Restore Fluid",
                         description: "Your stomach suffered acute infectious inflammation. Prioritize fluid retention, electrolytes, and zero-fiber soothing liquids.",
-                        gutBrainStatus: "Your enteric nervous system is in 'evacuate and protect' mode. High stress exacerbates hyper-motility. Keep environmental stimulation low.",
+                        gutBrainStatus: "Your enteric nervous system is in 'evacuate and protect' mode. Before your first sip, try 2 minutes of 4-4-4-4 box breathing and keep stimulation low to ease spasms.",
                         foods: [
-                            {
-                                id: "beh-box-breathing",
-                                name: "Parasympathetic Box Breathing (4-4-4-4)",
-                                category: "Behavioral Protocol",
-                                rating: "Recommended",
-                                vegetarian: true, vegan: true, glutenFree: true,
-                                summary: "Before your first sip of fluids, do 2 minutes of box breathing to stop gastric spasms.",
-                                science: "Clinical stress restricts blood flow to the GI tract. Deep diaphragmatic breathing stimulates the vagus nerve, manually shifting the autonomic nervous system out of 'evacuation' mode to reduce cramping."
-                            },
                             {
                                 id: "fp-p1-23",
                                 name: "Soft Boiled Bottle Gourd (Lauki / Opo Squash)",
@@ -2408,7 +2380,8 @@
                             <span>${label} (${items.length})</span>
                         </span>
                         <span class="inline-flex items-center gap-2">
-                            <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full border ${badgeClass}">Tap to expand</span>
+                            <span class="drawer-hint-closed text-[11px] font-semibold px-2 py-0.5 rounded-full border ${badgeClass}">Tap to expand</span>
+                            <span class="drawer-hint-open text-[11px] font-semibold px-2 py-0.5 rounded-full border ${badgeClass}">Hide</span>
                             <span class="drawer-chevron text-[10px] text-stone-600 inline-block transition-transform duration-150" aria-hidden="true">▼</span>
                         </span>
                     </summary>
